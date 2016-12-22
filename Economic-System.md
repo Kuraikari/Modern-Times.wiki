@@ -1,8 +1,6 @@
 # The Economic System
 ## Content
 
-***
-
 **Here are the countries listed with their cities and capitals**  
 * Countries
 * Cities
