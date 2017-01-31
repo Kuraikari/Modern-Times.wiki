@@ -6,7 +6,7 @@
 * Cities
   
 
-**The existing currencies are listed here with the exchange rates** _(does not base not on real information)_
+**The existing currencies are listed here with the exchange rates** _(does not base on real information)_
 * Currencies
 * Exchange Rates
   
