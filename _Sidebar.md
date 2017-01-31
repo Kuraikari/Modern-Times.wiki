@@ -1,1 +1,1 @@
- Sidebar for the categories
+Sidebar for the categories
