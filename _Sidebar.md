@@ -1,3 +1,1 @@
-This Sidebar
-Is 
-Great
+Make this Sidebar great again!
