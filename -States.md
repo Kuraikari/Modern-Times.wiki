@@ -1,1 +1,0 @@
-There are some states in the game.
