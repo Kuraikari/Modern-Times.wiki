@@ -1,1 +1,1 @@
-Project by Kuraikari [KOA]
+Project by **Kuraikari ** [KOA]
